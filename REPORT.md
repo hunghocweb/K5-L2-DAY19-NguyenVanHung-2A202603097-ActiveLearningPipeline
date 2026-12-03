@@ -5,7 +5,7 @@
 - **Weight khởi tạo.** Dùng `yolo26n.pt` cho baseline COCO và khởi tạo lại từ cùng weight ở mỗi vòng. Ba vòng chạy trên Colab T4 với Ultralytics 8.4.215, ảnh đầu vào 640 px, 50 epoch và seed huấn luyện 19.
 - **Bộ Test.** 30 ảnh đã duyệt, gồm 106 box, trong đó có 82 car, 12 truck và 12 pedestrian. Mã SHA-256 của nhãn Test khớp giữa các lần đánh giá.
 - **Chọn 20 ảnh Vòng 0.** Dùng danh sách đã xuất từ web, trải qua 7 đoạn ghi. Mỗi đoạn R01, R02, R03, R07, R08 và R09 có 3 ảnh, còn R10 có 2 ảnh. Các khung cùng đoạn cách nhau ít nhất 3 giây. Cách phân bố này tạo tập khởi đầu có nhiều bối cảnh đường phố và giảm lặp giữa các khung liên tiếp.
-- **Quy ước gán nhãn.** Dùng ngưỡng chiều cao 16 px trên ảnh gốc, vẽ theo phần nhìn thấy và bỏ rơ-moóc lưới đứng riêng, như trong `d19_025.jpg` và `d19_047.jpg`. Ở `d19_137.jpg`, bỏ biển công trường và cọc tiêu, giữ box xe chuyên dụng. Trợ lý AI trực tiếp soát và chỉnh nhãn Vòng 1 và Vòng 2 bằng cách đối chiếu ảnh gốc với box gợi ý. Số liệu đánh giá lấy từ các lượt huấn luyện Colab.
+- **Quy ước gán nhãn.** Dùng ngưỡng chiều cao 16 px trên ảnh gốc, vẽ theo phần nhìn thấy và bỏ rơ-moóc lưới đứng riêng, như trong `d19_025.jpg` và `d19_047.jpg`. Ở `d19_137.jpg`, bỏ biển công trường và cọc tiêu, giữ box xe chuyên dụng. Số liệu đánh giá lấy từ các lượt huấn luyện Colab.
 
 ## 2. Kết quả từng phase
 
